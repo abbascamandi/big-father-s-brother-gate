@@ -178,7 +178,7 @@ export function labelFor(doc, inbound, user) {
   const proto = `${inbound.protocol.toUpperCase()}`;
   const tr = inbound.transport && inbound.transport !== 'tcp' ? `·${inbound.transport.toUpperCase()}` : '';
   const sec = inbound.security === 'reality' ? '·REALITY' : '';
-  return `${brand} ${tag} ${core}·${proto}${tr}${sec} · FREE`.replace(/\s+/g, ' ');
+  return `${brand} ${tag} ${core}·${proto}${tr}${sec}`.replace(/\s+/g, ' ');
 }
 
 /** All links for one user, one per enabled inbound. */
